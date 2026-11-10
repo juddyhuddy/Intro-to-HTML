@@ -10,9 +10,9 @@ function inject(item) {
   );
 }
 // reminder to add class to button
-const buttons = document.querySelectorAll('button');
+const buttons = document.querySelectorAll("button");
 buttons.forEach((button)=>)
   button.addEventListener("click", function (event) {
-    console.log(event.target.closest('.card').getAttribute("data-item");
+    console.log(event.target.closest("".card").getAttribute("data-item");
   }),
   }
